@@ -1,16 +1,14 @@
 ## Hi there 👋
 
-<!--
-**Jibinthomas0007/Jibinthomas0007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Full Stack Developer (React + Laravel)
 
-Here are some ideas to get you started:
+I build modern web applications with clean UI and scalable backend APIs
+Tech: React, Redux, Tailwind, Laravel, PHP, MySQL
+Currently working on: Authentication systems & real-world full-stack apps
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Featured Projects:
+
+Full Stack Auth System (JWT + React + Laravel)
+Animated React Login UI (GSAP)
+
+Open to internships / junior developer roles
